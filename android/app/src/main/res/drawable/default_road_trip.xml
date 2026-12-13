@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="400dp"
+    android:viewportWidth="300"
+    android:viewportHeight="400">
+    <!-- Editorial Midnight backdrop -->
+    <path
+        android:fillColor="#111820"
+        android:pathData="M0,0h300v400h-300z" />
+    <!-- Subtle topographic ridge layers -->
+    <path
+        android:fillColor="#17222E"
+        android:pathData="M0,210 L62,148 L128,186 L204,122 L300,178 L300,400 L0,400 Z" />
+    <path
+        android:fillColor="#1E2C3B"
+        android:pathData="M0,256 L84,212 L166,244 L242,196 L300,224 L300,400 L0,400 Z" />
+    <!-- Winding mountain pass road ribbon -->
+    <path
+        android:fillColor="#0D131A"
+        android:pathData="M112,400 C138,342 84,306 146,266 C198,232 184,202 152,184 L164,184 C206,204 224,238 168,274 C118,306 184,344 166,400 Z" />
+    <!-- Performance Orange apex racing line -->
+    <path
+        android:strokeColor="#E87532"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M139,392 C156,346 108,308 156,270 C196,238 192,208 158,188" />
+    <!-- Apex Blue start/finish telemetry marker -->
+    <path
+        android:fillColor="#075DB8"
+        android:pathData="M158,180 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <path
+        android:fillColor="#F3F4F2"
+        android:pathData="M158,180 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <!-- Subtle horizon grid lines -->
+    <path
+        android:strokeColor="#2B3645"
+        android:strokeWidth="1"
+        android:pathData="M24,68 L276,68 M24,84 L140,84" />
+</vector>

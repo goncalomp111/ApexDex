@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="400dp"
+    android:viewportWidth="300"
+    android:viewportHeight="400">
+    <!-- Editorial Twilight Sky -->
+    <path
+        android:fillColor="#111820"
+        android:pathData="M0,0h300v400h-300z" />
+    <!-- Horizon sun glow disc -->
+    <path
+        android:fillColor="#E87532"
+        android:fillAlpha="0.88"
+        android:pathData="M210,138 m-26,0 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0" />
+    <!-- Distant mountain range -->
+    <path
+        android:fillColor="#1A2431"
+        android:pathData="M0,234 L72,158 L142,208 L216,144 L300,204 L300,400 L0,400 Z" />
+    <!-- Foreground scenic ridge -->
+    <path
+        android:fillColor="#223041"
+        android:pathData="M0,278 L98,218 L184,264 L256,222 L300,248 L300,400 L0,400 Z" />
+    <!-- Coastal overlook line -->
+    <path
+        android:fillColor="#0D131A"
+        android:pathData="M0,322 L300,322 L300,400 L0,400 Z" />
+    <!-- Apex Blue horizon water reflection -->
+    <path
+        android:strokeColor="#075DB8"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M168,340 L252,340 M184,354 L236,354" />
+</vector>

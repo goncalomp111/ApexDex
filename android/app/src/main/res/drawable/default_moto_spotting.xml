@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="400dp"
+    android:viewportWidth="300"
+    android:viewportHeight="400">
+    <!-- Editorial Midnight Paddock backdrop -->
+    <path
+        android:fillColor="#111820"
+        android:pathData="M0,0h300v400h-300z" />
+    <path
+        android:fillColor="#18212C"
+        android:pathData="M0,268h300v132h-300z" />
+    <path
+        android:strokeColor="#2B3645"
+        android:strokeWidth="1.2"
+        android:pathData="M0,268 L300,268 M28,88 L272,88" />
+    <!-- Lean angle telemetry arc -->
+    <path
+        android:strokeColor="#075DB8"
+        android:strokeWidth="2"
+        android:pathData="M62,162 C110,118 190,118 238,162" />
+    <!-- Superbike fairing & tail silhouette -->
+    <path
+        android:fillColor="#222E3C"
+        android:pathData="M86,216 L132,202 L166,184 L208,186 L232,204 L218,236 L142,240 L102,226 Z" />
+    <!-- Exhaust / Performance Orange frame line -->
+    <path
+        android:strokeColor="#E87532"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M114,226 L168,200 L226,204" />
+    <!-- Front & Rear wheels -->
+    <path
+        android:strokeColor="#9BA6B2"
+        android:strokeWidth="5"
+        android:pathData="M90,248 m-24,0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0" />
+    <path
+        android:strokeColor="#9BA6B2"
+        android:strokeWidth="5"
+        android:pathData="M214,248 m-24,0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0" />
+    <path
+        android:fillColor="#E87532"
+        android:pathData="M90,248 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#E87532"
+        android:pathData="M214,248 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>

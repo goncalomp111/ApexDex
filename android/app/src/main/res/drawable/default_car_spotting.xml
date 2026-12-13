@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="400dp"
+    android:viewportWidth="300"
+    android:viewportHeight="400">
+    <!-- Editorial Midnight Studio backdrop -->
+    <path
+        android:fillColor="#111820"
+        android:pathData="M0,0h300v400h-300z" />
+    <!-- Studio floor reflection -->
+    <path
+        android:fillColor="#18212C"
+        android:pathData="M0,264h300v136h-300z" />
+    <!-- Technical studio horizon lines -->
+    <path
+        android:strokeColor="#2B3645"
+        android:strokeWidth="1.2"
+        android:pathData="M0,264 L300,264 M28,88 L272,88" />
+    <!-- Sleek motorsport GT coupe silhouette -->
+    <path
+        android:fillColor="#222E3C"
+        android:pathData="M42,250 L50,224 C56,210 74,202 104,196 L138,176 C158,166 196,166 218,178 L244,198 C258,204 264,216 264,230 L264,250 Z" />
+    <!-- Cabin window line -->
+    <path
+        android:fillColor="#111820"
+        android:pathData="M114,196 L142,180 C162,172 192,172 210,182 L226,196 Z" />
+    <!-- Apex Blue aerodynamic accent streak -->
+    <path
+        android:strokeColor="#075DB8"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M44,218 C92,212 192,208 260,214" />
+    <!-- Performance Orange brake caliper accent -->
+    <path
+        android:fillColor="#111820"
+        android:pathData="M94,250 m-24,0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0" />
+    <path
+        android:fillColor="#111820"
+        android:pathData="M214,250 m-24,0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0" />
+    <path
+        android:strokeColor="#9BA6B2"
+        android:strokeWidth="2.5"
+        android:pathData="M94,250 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0" />
+    <path
+        android:strokeColor="#9BA6B2"
+        android:strokeWidth="2.5"
+        android:pathData="M214,250 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0" />
+    <path
+        android:fillColor="#E87532"
+        android:pathData="M94,250 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#E87532"
+        android:pathData="M214,250 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>
